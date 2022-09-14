@@ -18,6 +18,14 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "scripts", "scripts", "{EADA
 		UpdateDatabase.ps1 = UpdateDatabase.ps1
 	EndProjectSection
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{3CBE2141-BC7B-4F2D-9F1D-D927083ACC6F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinchHunter.Server.Tests", "WinchHunter.Server.Tests\WinchHunter.Server.Tests.csproj", "{DF21606E-1D06-481C-BCC7-851F2303AF54}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinchHunter.Client.Tests", "WinchHunter.Client.Tests\WinchHunter.Client.Tests.csproj", "{28FF77FF-8483-4B35-B73D-733FA6FA4F4F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinchHunter.Shared.Tests", "WinchHunter.Shared.Tests\WinchHunter.Shared.Tests.csproj", "{C695721E-A124-45ED-AACC-0FCC01DAAC7B}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -36,6 +44,18 @@ Global
 		{D4D65698-19ED-45AC-9EC7-44CF7DC880BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D4D65698-19ED-45AC-9EC7-44CF7DC880BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D4D65698-19ED-45AC-9EC7-44CF7DC880BF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF21606E-1D06-481C-BCC7-851F2303AF54}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF21606E-1D06-481C-BCC7-851F2303AF54}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF21606E-1D06-481C-BCC7-851F2303AF54}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF21606E-1D06-481C-BCC7-851F2303AF54}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28FF77FF-8483-4B35-B73D-733FA6FA4F4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28FF77FF-8483-4B35-B73D-733FA6FA4F4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28FF77FF-8483-4B35-B73D-733FA6FA4F4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28FF77FF-8483-4B35-B73D-733FA6FA4F4F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C695721E-A124-45ED-AACC-0FCC01DAAC7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C695721E-A124-45ED-AACC-0FCC01DAAC7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C695721E-A124-45ED-AACC-0FCC01DAAC7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C695721E-A124-45ED-AACC-0FCC01DAAC7B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -44,6 +64,9 @@ Global
 		{A2A1D8C9-4DB3-4C3F-BAE5-315316DA60B9} = {42CBB351-8200-487F-BE70-A6A8878C6D69}
 		{AA754CE8-5079-4CF4-AB71-819C3C6553E2} = {42CBB351-8200-487F-BE70-A6A8878C6D69}
 		{D4D65698-19ED-45AC-9EC7-44CF7DC880BF} = {42CBB351-8200-487F-BE70-A6A8878C6D69}
+		{DF21606E-1D06-481C-BCC7-851F2303AF54} = {3CBE2141-BC7B-4F2D-9F1D-D927083ACC6F}
+		{28FF77FF-8483-4B35-B73D-733FA6FA4F4F} = {3CBE2141-BC7B-4F2D-9F1D-D927083ACC6F}
+		{C695721E-A124-45ED-AACC-0FCC01DAAC7B} = {3CBE2141-BC7B-4F2D-9F1D-D927083ACC6F}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {09C3B034-9B8C-46E7-BF50-4A4C89D41C9F}
