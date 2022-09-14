@@ -1,7 +1,7 @@
-$serviceWorkerPath = 'WinchHuntApp\WinchHuntApp\Client\wwwroot\service-worker.published.js'
+$serviceWorkerPath = 'WinchHunter\WinchHunter\Client\wwwroot\service-worker.published.js'
 
-$clientBuildPath = 'WinchHuntApp\WinchHuntApp\Client\Properties\ClientBuild.cs'
-$serverBuildPath = 'WinchHuntApp\WinchHuntApp\Server\Properties\ServerBuild.cs'
+$clientBuildPath = 'WinchHunter\WinchHunter\Client\Properties\ClientBuild.cs'
+$serverBuildPath = 'WinchHunter\WinchHunter\Server\Properties\ServerBuild.cs'
 
 $DevBuildPlaceholder = 'DEV000000000#'
 
