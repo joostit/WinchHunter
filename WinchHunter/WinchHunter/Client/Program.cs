@@ -2,6 +2,7 @@ using Microsoft.AspNetCore.Components.Web;
 using Microsoft.AspNetCore.Components.WebAssembly.Authentication;
 using Microsoft.AspNetCore.Components.WebAssembly.Hosting;
 using WinchHunter.Client;
+using WinchHunter.Client.Services;
 
 namespace WinchHunter.Client
 {
@@ -18,6 +19,8 @@ namespace WinchHunter.Client
 
             // Supply HttpClient instances that include access tokens when making requests to the server project
             builder.Services.AddScoped(sp => sp.GetRequiredService<IHttpClientFactory>().CreateClient("WinchHunter.ServerAPI"));
+
+            builder.Services.AddScoped<BuildNumberService>();
 
             builder.Services.AddApiAuthorization();
 
