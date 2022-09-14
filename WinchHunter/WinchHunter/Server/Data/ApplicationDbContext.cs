@@ -13,5 +13,23 @@ namespace WinchHunter.Server.Data
             IOptions<OperationalStoreOptions> operationalStoreOptions) : base(options, operationalStoreOptions)
         {
         }
+
+
+        protected override void OnModelCreating(ModelBuilder builder)
+        {
+            base.OnModelCreating(builder);
+
+            CreateDatabase(builder);
+
+            DataSeeder userSeeder = new DataSeeder();
+            userSeeder.Seed(builder);
+        }
+
+
+        private void CreateDatabase(ModelBuilder builder)
+        {
+
+        }
+
     }
 }
